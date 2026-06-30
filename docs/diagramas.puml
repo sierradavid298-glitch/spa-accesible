@@ -1,0 +1,53 @@
+@startuml
+title Diagrama de Componentes - Campus Connect
+
+package "Frontend SPA" {
+
+  [Página de Inicio]
+  [Inicio de Sesión]
+  [Dashboard]
+  [Materias]
+  [Calificaciones]
+  [Perfil]
+  [Formulario]
+  [Reportes]
+
+}
+
+package "Componentes Reutilizables" {
+
+  [Barra de Navegación]
+  [Menú Lateral]
+  [Botón]
+  [Formulario Base]
+  [Tarjeta]
+  [Tabla]
+  [Breadcrumbs]
+  [Footer]
+
+}
+
+[Página de Inicio] --> [Inicio de Sesión]
+
+[Inicio de Sesión] --> [Dashboard]
+
+[Dashboard] --> [Materias]
+[Dashboard] --> [Calificaciones]
+[Dashboard] --> [Perfil]
+[Dashboard] --> [Reportes]
+
+[Materias] --> [Formulario]
+[Perfil] --> [Formulario]
+
+[Dashboard] --> [Barra de Navegación]
+[Dashboard] --> [Menú Lateral]
+[Dashboard] --> [Tarjeta]
+[Dashboard] --> [Footer]
+
+[Materias] --> [Tabla]
+[Materias] --> [Breadcrumbs]
+
+[Formulario] --> [Botón]
+[Formulario] --> [Formulario Base]
+
+@enduml
